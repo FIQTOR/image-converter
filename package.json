@@ -1,5 +1,5 @@
 {
-  "name": "qrcode-generator",
+  "name": "image-converter",
   "version": "1.0.0",
   "private": true,
   "dependencies": {
