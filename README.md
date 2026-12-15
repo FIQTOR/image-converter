@@ -1,9 +1,9 @@
 
-# OptiImage - Elite Image Processing Pipeline ⚡️
+# OptiImage - Elite Image Processing Pipeline 
 
 OptiImage is a high-performance, client-side image optimization and conversion tool built with React and Vite. Designed with a sleek, minimalist "Vercel Dark" aesthetic, it empowers developers and users to batch-process images entirely within the browser—ensuring maximum privacy and blazing-fast speeds.
 
-## ✨ Features
+## Features
 
 - **100% Client-Side Processing:** Your files never leave your device. All optimization happens locally in the browser.
 - **Batch Processing:** Drag, drop, and process dozens of images simultaneously.
@@ -16,13 +16,13 @@ OptiImage is a high-performance, client-side image optimization and conversion t
 - **Elite Dark Mode UI:** A distraction-free, developer-centric interface inspired by Geist / Vercel UI.
 - **Mobile Responsive:** Fully functional and beautifully adapted for smaller screens.
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - **Framework:** [React 18](https://react.dev/) + [Vite](https://vitejs.dev/)
 - **Styling:** [Tailwind CSS](https://tailwindcss.com/)
 - **Icons:** [Lucide React](https://lucide.dev/)
 
-## 🚀 Getting Started
+## Getting Started
 
 Follow these instructions to get a copy of the project up and running on your local machine for development and testing purposes.
 
@@ -62,7 +62,7 @@ npm start
 
 5. Open your browser and visit `http://localhost:5173` to view the application.
 
-## 💡 Usage
+## Usage
 
 1. **Upload:** Drag and drop your image files into the designated drop zone, or click to browse your file system.
 2. **Select & Configure:** Click on any file in the queue (left panel) to open its configuration (right panel).
@@ -71,7 +71,7 @@ npm start
 5. **Deploy:** Click **"Deploy Optimization"** to start processing.
 6. **Download:** Once processing is complete, download your optimized assets in a single `.ZIP` file.
 
-## 🤝 Contributing
+## Contributing
 
 Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://www.google.com/search?q=https://github.com/FIQTOR/image-converter/issues).
 
@@ -81,7 +81,7 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 4. Push to the Branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📝 License
+## License
 
 Distributed under the MIT License. See `LICENSE` for more information.
 
